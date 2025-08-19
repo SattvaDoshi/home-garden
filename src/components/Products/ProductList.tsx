@@ -79,7 +79,7 @@ export const ProductList = ({ products, className }: ProductListProps) => {
             <img
               src={product.images[0]}
               alt={product.name}
-              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300"
+              className="w-full h-full object-cover hover:grayscale-0 transition-all duration-300"
             />
           </Link>
 

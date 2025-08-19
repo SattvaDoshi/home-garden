@@ -37,8 +37,8 @@ const dummyProducts: Product[] = [
     price: 89,
     originalPrice: 129,
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://plus.unsplash.com/premium_photo-1679921582421-f770b37cd4d5',
+      'https://plus.unsplash.com/premium_photo-1680127401482-4acec645f168?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
     ],
     category: 'Indoor Plants',
     brand: 'EDEN',
@@ -55,8 +55,8 @@ const dummyProducts: Product[] = [
     name: 'Ceramic Planter Set',
     price: 145,
     images: [
-      'https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1692719968184-1f149cea1464?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fENlcmFtaWMlMjBQbGFudGVyJTIwU2V0fGVufDB8fDB8fHww',
+      'https://plus.unsplash.com/premium_photo-1661458310766-39606514ba2f?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
     ],
     category: 'Planters',
     brand: 'PURE',
@@ -72,8 +72,8 @@ const dummyProducts: Product[] = [
     name: 'Modern Garden Bench',
     price: 320,
     images: [
-      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1712940881811-673e36efd447?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TW9kZXJuJTIwR2FyZGVuJTIwQmVuY2h8ZW58MHx8MHx8fDA%3D',
+      'https://images.unsplash.com/photo-1712940881811-673e36efd447?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TW9kZXJuJTIwR2FyZGVuJTIwQmVuY2h8ZW58MHx8MHx8fDA%3D'
     ],
     category: 'Garden Furniture',
     brand: 'MINIMAL',
@@ -89,8 +89,8 @@ const dummyProducts: Product[] = [
     name: 'Geometric Wall Shelf',
     price: 75,
     images: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://plus.unsplash.com/premium_photo-1700502418297-535c711d63c6?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8R2VvbWV0cmljJTIwV2FsbCUyMFNoZWxmfGVufDB8fDB8fHww',
+      'https://plus.unsplash.com/premium_photo-1700502418297-535c711d63c6?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8R2VvbWV0cmljJTIwV2FsbCUyMFNoZWxmfGVufDB8fDB8fHww'
     ],
     category: 'Home Décor',
     brand: 'FORM',
@@ -108,8 +108,8 @@ const dummyProducts: Product[] = [
     price: 45,
     originalPrice: 65,
     images: [
-      'https://images.unsplash.com/photo-1631540676694-c2c64c09681b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1631540676694-c2c64c09681b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://plus.unsplash.com/premium_photo-1736505437580-7d2dfc89994e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QmFtYm9vJTIwU3RvcmFnZSUyMEJhc2tldHxlbnwwfHwwfHx8MA%3D%3D',
+      'https://plus.unsplash.com/premium_photo-1736505437580-7d2dfc89994e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QmFtYm9vJTIwU3RvcmFnZSUyMEJhc2tldHxlbnwwfHwwfHx8MA%3D%3D'
     ],
     category: 'Storage',
     brand: 'NATURAL',
@@ -125,8 +125,8 @@ const dummyProducts: Product[] = [
     name: 'Designer Watering Can',
     price: 125,
     images: [
-      'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://plus.unsplash.com/premium_photo-1677140457101-a2a51f30e628?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8RGVzaWduZXIlMjBXYXRlcmluZyUyMENhbnxlbnwwfHwwfHx8MA%3D%3D',
+      'https://plus.unsplash.com/premium_photo-1677140457101-a2a51f30e628?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8RGVzaWduZXIlMjBXYXRlcmluZyUyMENhbnxlbnwwfHwwfHx8MA%3D%3D'
     ],
     category: 'Garden Tools',
     brand: 'EDEN',
@@ -143,8 +143,8 @@ const dummyProducts: Product[] = [
     name: 'Concrete Planters Set',
     price: 180,
     images: [
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1660144954118-def130cea46d?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q29uY3JldGUlMjBQbGFudGVycyUyMFNldHxlbnwwfHwwfHx8MA%3D%3D',
+      'https://images.unsplash.com/photo-1660144954118-def130cea46d?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q29uY3JldGUlMjBQbGFudGVycyUyMFNldHxlbnwwfHwwfHx8MA%3D%3D'
     ],
     category: 'Planters',
     brand: 'CONCRETE',
@@ -161,8 +161,8 @@ const dummyProducts: Product[] = [
     price: 220,
     originalPrice: 280,
     images: [
-      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1685302874389-ed7790984a2e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TW9kZXJuJTIwRmxvb3IlMjBMYW1wfGVufDB8fDB8fHww',
+      'https://images.unsplash.com/photo-1685302874389-ed7790984a2e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TW9kZXJuJTIwRmxvb3IlMjBMYW1wfGVufDB8fDB8fHww'
     ],
     category: 'Lighting',
     brand: 'ILLUMINATE',
@@ -193,8 +193,8 @@ const productsSlice = createSlice({
   reducers: {
     setSelectedCategory: (state, action: PayloadAction<string>) => {
       state.selectedCategory = action.payload;
-      state.filteredProducts = action.payload === 'All' 
-        ? state.products 
+      state.filteredProducts = action.payload === 'All'
+        ? state.products
         : state.products.filter(product => product.category === action.payload);
     },
     setSearchQuery: (state, action: PayloadAction<string>) => {

@@ -24,11 +24,12 @@ export const Footer = () => {
           {/* Brand Section */}
           <div className="lg:col-span-1">
             <Link to="/" className="text-2xl font-bold mb-4 block">
-              LUXE
+              EDEN
             </Link>
             <p className="text-white/70 mb-6">
-              Crafting timeless elegance through premium fashion pieces that embody sophistication and modern luxury.
-            </p>
+  Bringing nature and design together with thoughtfully crafted home and garden pieces that inspire comfort, style, and sustainability.
+</p>
+
             <div className="flex space-x-4">
               {socialLinks.map(({ icon: Icon, href, label }) => (
                 <a
