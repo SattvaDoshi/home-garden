@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Heart, ShoppingBag, Truck, RotateCcw, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { RatingStars } from "@/components/UI/RatingStars";
+import { RatingStars } from "@/components/ui/RatingStars";
 import { Product } from "@/store/slices/productsSlice";
 import { useAppDispatch, useAppSelector } from "@/hooks/redux";
 import { addToCart } from "@/store/slices/cartSlice";

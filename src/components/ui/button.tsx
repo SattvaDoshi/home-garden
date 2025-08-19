@@ -18,6 +18,7 @@ const buttonVariants = cva(
         destructive: "bg-red-600 text-white hover:bg-red-700",
         outline: "border border-gray-300 bg-white hover:bg-gray-100 hover:text-black",
         secondary: "bg-gray-100 text-black hover:bg-gray-200",
+        rose: "bg-rose-gold text-black",
         ghost: "bg-transparent hover:bg-gray-100 hover:text-black",
         link: "text-black underline-offset-4 hover:underline",
         // Home & Garden-appropriate, modern minimal, monochrome

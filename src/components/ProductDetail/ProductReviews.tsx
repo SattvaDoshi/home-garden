@@ -1,5 +1,5 @@
 import { Star, User } from "lucide-react";
-import { RatingStars } from "@/components/UI/RatingStars";
+import { RatingStars } from "@/components/ui/RatingStars";
 import { Product } from "@/store/slices/productsSlice";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
